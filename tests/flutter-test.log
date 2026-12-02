@@ -1,0 +1,19 @@
+   Woah! You appear to be trying to run flutter as root.
+   We strongly recommend running the flutter tool without superuser privileges.
+  /
+📎
+00:00 +0: loading /home/hatch/workspace/flutter-samples/material_3_demo/test/color_screen_test.dart
+00:00 +0: /home/hatch/workspace/flutter-samples/material_3_demo/test/color_screen_test.dart: Color palettes screen shows correctly when color icon is clicked on NavigationBar
+00:09 +1: /home/hatch/workspace/flutter-samples/material_3_demo/test/color_screen_test.dart: Color palettes screen shows correctly when color icon is clicked on NavigationBar
+00:12 +2: /home/hatch/workspace/flutter-samples/material_3_demo/test/color_screen_test.dart: Color palettes screen shows correctly when color icon is clicked on NavigationBar
+00:14 +3: /home/hatch/workspace/flutter-samples/material_3_demo/test/color_screen_test.dart: Color palettes screen shows correctly when color icon is clicked on NavigationBar
+00:15 +4: /home/hatch/workspace/flutter-samples/material_3_demo/test/color_screen_test.dart: Color palettes screen shows correctly when color icon is clicked on NavigationRail
+00:22 +5: /home/hatch/workspace/flutter-samples/material_3_demo/test/elevation_screen_test.dart: Surface Tones screen shows correctly when the corresponding icon is selected on NavigationBar
+00:23 +6: /home/hatch/workspace/flutter-samples/material_3_demo/test/elevation_screen_test.dart: Surface Tones screen shows correctly when the corresponding icon is selected on NavigationBar
+00:23 +7: /home/hatch/workspace/flutter-samples/material_3_demo/test/elevation_screen_test.dart: Surface Tones screen shows correctly when the corresponding icon is selected on NavigationBar
+00:28 +8: /home/hatch/workspace/flutter-samples/material_3_demo/test/typography_screen_test.dart: Typography screen shows correctly when the corresponding icon is selected on NavigationBar
+00:35 +9: /home/hatch/workspace/flutter-samples/material_3_demo/test/elevation_screen_test.dart: Surface Tones screen shows correctly when the corresponding icon is selected on NavigationRail
+00:35 +10: /home/hatch/workspace/flutter-samples/material_3_demo/test/typography_screen_test.dart: Typography screen shows correctly when the corresponding icon is selected on NavigationRail
+00:35 +11: /home/hatch/workspace/flutter-samples/material_3_demo/test/typography_screen_test.dart: Typography screen shows correctly when the corresponding icon is selected on NavigationRail
+00:39 +12: /home/hatch/workspace/flutter-samples/material_3_demo/test/typography_screen_test.dart: Typography screen shows correct content
+00:39 +13: All tests passed!

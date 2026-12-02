@@ -1,0 +1,29 @@
+   Woah! You appear to be trying to run flutter as root.
+   We strongly recommend running the flutter tool without superuser privileges.
+  /
+📎
+00:00 +0: loading /home/hatch/workspace/flutter-samples/material_3_demo/integration_test/integration_test.dart
+Building Linux application...                                   
+CMake Error: CMake was unable to find a build program corresponding to "Ninja".  CMAKE_MAKE_PROGRAM is not set.  You probably need to select a different build tool.
+CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
+00:00 +0 -1: loading /home/hatch/workspace/flutter-samples/material_3_demo/integration_test/integration_test.dart [E]
+  Failed to load "/home/hatch/workspace/flutter-samples/material_3_demo/integration_test/integration_test.dart": Unable to generate build files
+  package:flutter_tools/src/base/common.dart 36:3                    throwToolExit
+  package:flutter_tools/src/linux/build_linux.dart 201:5             _runCmake
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/linux/build_linux.dart 89:5              buildLinux
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/linux/linux_device.dart 67:5             LinuxDevice.buildForDevice
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/desktop_device.dart 105:7                DesktopDevice.startApp
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/test/integration_test_device.dart 59:39  IntegrationTestTestDevice.start
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/test/flutter_platform.dart 686:51        FlutterPlatform._startTest.<fn>
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/base/async_guard.dart 108:24             asyncGuard.<fn>
+  
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/hatch/workspace/flutter-samples/material_3_demo/integration_test/integration_test.dart: loading /home/hatch/workspace/flutter-samples/material_3_demo/integration_test/integration_test.dart

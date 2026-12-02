@@ -1,0 +1,9 @@
+   Woah! You appear to be trying to run flutter as root.
+   We strongly recommend running the flutter tool without superuser privileges.
+  /
+📎
+00:00 +0: loading /home/hatch/workspace/flutter-samples/material_3_demo/test/component_screen_test.dart
+00:00 +0: Default main page shows all M3 components
+00:03 +1: NavigationRail doesn't show when width value is small than 1000 (in Portrait mode or narrow screen)
+00:04 +2: NavigationRail shows when width value is greater than or equal to 1000 (in Landscape mode or wider screen)
+00:04 +3: All tests passed!

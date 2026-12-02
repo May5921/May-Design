@@ -1,0 +1,238 @@
+{
+  "project": "material-web",
+  "url": "http://127.0.0.1:44103/index.html",
+  "startedAt": "2026-12-02T07:32:51.568Z",
+  "viewports": {
+    "360": {
+      "checks": {
+        "definedTags": [
+          "md-filled-button",
+          "md-outlined-button",
+          "md-text-button",
+          "md-icon-button",
+          "md-fab",
+          "md-filled-text-field",
+          "md-outlined-text-field",
+          "md-checkbox",
+          "md-radio",
+          "md-switch",
+          "md-chip-set",
+          "md-filter-chip",
+          "md-assist-chip",
+          "md-tabs",
+          "md-primary-tab",
+          "md-list",
+          "md-list-item",
+          "md-dialog",
+          "md-slider",
+          "md-linear-progress",
+          "md-icon"
+        ],
+        "missingTags": [],
+        "elementCount": 35,
+        "headingVisible": true,
+        "hOverflow": 0,
+        "btnPrimary": true,
+        "btnDisabledNoFire": true,
+        "btnDisabledAttr": true,
+        "fieldValue": "hello",
+        "checkboxToggle": true,
+        "checkboxPreset": true,
+        "radioSwitch": true,
+        "switchToggle": true,
+        "tabStatus": true,
+        "tabPanel": true,
+        "dialogOpen": true,
+        "dialogClosed": true,
+        "sliderDrag": {
+          "before": 40,
+          "after": 83,
+          "changed": true
+        },
+        "focusChain": [
+          "md-primary-tab#tab-1 fv=true",
+          "md-filled-button#btn-primary/button fv=false",
+          "md-outlined-button#btn-outlined/button fv=false",
+          "md-text-button#btn-text/button fv=false",
+          "md-icon-button#btn-icon/button fv=false",
+          "md-filled-text-field#field-filled/input fv=false",
+          "md-outlined-text-field#field-outlined/input fv=false",
+          "md-checkbox#chk/input fv=false",
+          "md-checkbox#chk-checked/input fv=false",
+          "md-radio#radio-1 fv=true",
+          "md-switch#switch-1/input fv=false",
+          "md-switch#switch-on/input fv=false",
+          "md-filter-chip#chip-1/button fv=false",
+          "md-slider#slider/input fv=false",
+          "md-outlined-button#btn-dialog/button fv=false",
+          "md-fab#fab/button fv=false"
+        ],
+        "focusReachesButton": true
+      },
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "failedRequests": [
+        "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200 :: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    },
+    "390": {
+      "checks": {
+        "definedTags": [
+          "md-filled-button",
+          "md-outlined-button",
+          "md-text-button",
+          "md-icon-button",
+          "md-fab",
+          "md-filled-text-field",
+          "md-outlined-text-field",
+          "md-checkbox",
+          "md-radio",
+          "md-switch",
+          "md-chip-set",
+          "md-filter-chip",
+          "md-assist-chip",
+          "md-tabs",
+          "md-primary-tab",
+          "md-list",
+          "md-list-item",
+          "md-dialog",
+          "md-slider",
+          "md-linear-progress",
+          "md-icon"
+        ],
+        "missingTags": [],
+        "elementCount": 35,
+        "headingVisible": true,
+        "hOverflow": 0,
+        "btnPrimary": true,
+        "btnDisabledNoFire": true,
+        "btnDisabledAttr": true,
+        "fieldValue": "hello",
+        "checkboxToggle": true,
+        "checkboxPreset": true,
+        "radioSwitch": true,
+        "switchToggle": true,
+        "tabStatus": true,
+        "tabPanel": true,
+        "dialogOpen": true,
+        "dialogClosed": true,
+        "sliderDrag": {
+          "before": 40,
+          "after": 83,
+          "changed": true
+        },
+        "focusChain": [
+          "md-primary-tab#tab-1 fv=true",
+          "md-filled-button#btn-primary/button fv=false",
+          "md-outlined-button#btn-outlined/button fv=false",
+          "md-text-button#btn-text/button fv=false",
+          "md-icon-button#btn-icon/button fv=false",
+          "md-filled-text-field#field-filled/input fv=false",
+          "md-outlined-text-field#field-outlined/input fv=false",
+          "md-checkbox#chk/input fv=false",
+          "md-checkbox#chk-checked/input fv=false",
+          "md-radio#radio-1 fv=true",
+          "md-switch#switch-1/input fv=false",
+          "md-switch#switch-on/input fv=false",
+          "md-filter-chip#chip-1/button fv=false",
+          "md-slider#slider/input fv=false",
+          "md-outlined-button#btn-dialog/button fv=false",
+          "md-fab#fab/button fv=false"
+        ],
+        "focusReachesButton": true
+      },
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "failedRequests": [
+        "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200 :: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    },
+    "430": {
+      "checks": {
+        "definedTags": [
+          "md-filled-button",
+          "md-outlined-button",
+          "md-text-button",
+          "md-icon-button",
+          "md-fab",
+          "md-filled-text-field",
+          "md-outlined-text-field",
+          "md-checkbox",
+          "md-radio",
+          "md-switch",
+          "md-chip-set",
+          "md-filter-chip",
+          "md-assist-chip",
+          "md-tabs",
+          "md-primary-tab",
+          "md-list",
+          "md-list-item",
+          "md-dialog",
+          "md-slider",
+          "md-linear-progress",
+          "md-icon"
+        ],
+        "missingTags": [],
+        "elementCount": 35,
+        "headingVisible": true,
+        "hOverflow": 0,
+        "btnPrimary": true,
+        "btnDisabledNoFire": true,
+        "btnDisabledAttr": true,
+        "fieldValue": "hello",
+        "checkboxToggle": true,
+        "checkboxPreset": true,
+        "radioSwitch": true,
+        "switchToggle": true,
+        "tabStatus": true,
+        "tabPanel": true,
+        "dialogOpen": true,
+        "dialogClosed": true,
+        "sliderDrag": {
+          "before": 40,
+          "after": 83,
+          "changed": true
+        },
+        "focusChain": [
+          "md-primary-tab#tab-1 fv=true",
+          "md-filled-button#btn-primary/button fv=false",
+          "md-outlined-button#btn-outlined/button fv=false",
+          "md-text-button#btn-text/button fv=false",
+          "md-icon-button#btn-icon/button fv=false",
+          "md-filled-text-field#field-filled/input fv=false",
+          "md-outlined-text-field#field-outlined/input fv=false",
+          "md-checkbox#chk/input fv=false",
+          "md-checkbox#chk-checked/input fv=false",
+          "md-radio#radio-1 fv=true",
+          "md-switch#switch-1/input fv=false",
+          "md-switch#switch-on/input fv=false",
+          "md-filter-chip#chip-1/button fv=false",
+          "md-slider#slider/input fv=false",
+          "md-outlined-button#btn-dialog/button fv=false",
+          "md-fab#fab/button fv=false"
+        ],
+        "focusReachesButton": true
+      },
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "failedRequests": [
+        "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200 :: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    }
+  },
+  "focusShotActive": "md-text-button#btn-text",
+  "reducedMotion": {
+    "renders": true,
+    "pageErrors": []
+  },
+  "finishedAt": "2026-12-02T07:33:07.390Z"
+}

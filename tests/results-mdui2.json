@@ -1,0 +1,241 @@
+{
+  "project": "mdui2",
+  "url": "http://127.0.0.1:43397/index.html",
+  "startedAt": "2026-12-02T07:33:15.322Z",
+  "viewports": {
+    "360": {
+      "checks": {
+        "definedTags": [
+          "mdui-top-app-bar",
+          "mdui-button",
+          "mdui-button-icon",
+          "mdui-text-field",
+          "mdui-checkbox",
+          "mdui-radio-group",
+          "mdui-radio",
+          "mdui-switch",
+          "mdui-chip",
+          "mdui-tabs",
+          "mdui-tab",
+          "mdui-tab-panel",
+          "mdui-list",
+          "mdui-list-item",
+          "mdui-dialog",
+          "mdui-fab",
+          "mdui-navigation-bar",
+          "mdui-navigation-bar-item",
+          "mdui-slider",
+          "mdui-linear-progress"
+        ],
+        "missingTags": [],
+        "elementCount": 44,
+        "headingVisible": true,
+        "hOverflow": 0,
+        "btnPrimary": true,
+        "btnDisabledNoFire": true,
+        "btnDisabledAttr": true,
+        "fieldValue": "hello",
+        "checkboxToggle": true,
+        "checkboxPreset": true,
+        "radioSwitch": true,
+        "switchToggle": true,
+        "tabStatus": true,
+        "tabPanel": true,
+        "navStatus": true,
+        "navValue": "list",
+        "dialogOpen": true,
+        "dialogClosed": true,
+        "sliderDrag": {
+          "before": 40,
+          "after": 84,
+          "changed": true
+        },
+        "focusChain": [
+          "mdui-button-icon/button fv=false",
+          "mdui-button-icon/button fv=false",
+          "mdui-tab fv=true",
+          "mdui-tab fv=true",
+          "mdui-tab fv=true",
+          "mdui-button#btn-primary/button fv=false",
+          "mdui-button#btn-tonal/button fv=false",
+          "mdui-button#btn-outlined/button fv=false",
+          "mdui-button#btn-text/button fv=false",
+          "mdui-button-icon#btn-icon/button fv=false",
+          "mdui-text-field#field-filled/input fv=false",
+          "mdui-text-field#field-outlined/input fv=false",
+          "mdui-checkbox#chk/input fv=false",
+          "mdui-checkbox#chk-checked/input fv=false",
+          "mdui-radio#radio-1 fv=true",
+          "mdui-switch#switch-1/input fv=false"
+        ],
+        "focusReachesButton": true
+      },
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "failedRequests": [
+        "https://fonts.googleapis.com/icon?family=Material+Icons :: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    },
+    "390": {
+      "checks": {
+        "definedTags": [
+          "mdui-top-app-bar",
+          "mdui-button",
+          "mdui-button-icon",
+          "mdui-text-field",
+          "mdui-checkbox",
+          "mdui-radio-group",
+          "mdui-radio",
+          "mdui-switch",
+          "mdui-chip",
+          "mdui-tabs",
+          "mdui-tab",
+          "mdui-tab-panel",
+          "mdui-list",
+          "mdui-list-item",
+          "mdui-dialog",
+          "mdui-fab",
+          "mdui-navigation-bar",
+          "mdui-navigation-bar-item",
+          "mdui-slider",
+          "mdui-linear-progress"
+        ],
+        "missingTags": [],
+        "elementCount": 44,
+        "headingVisible": true,
+        "hOverflow": 0,
+        "btnPrimary": true,
+        "btnDisabledNoFire": true,
+        "btnDisabledAttr": true,
+        "fieldValue": "hello",
+        "checkboxToggle": true,
+        "checkboxPreset": true,
+        "radioSwitch": true,
+        "switchToggle": true,
+        "tabStatus": true,
+        "tabPanel": true,
+        "navStatus": true,
+        "navValue": "list",
+        "dialogOpen": true,
+        "dialogClosed": true,
+        "sliderDrag": {
+          "before": 40,
+          "after": 84,
+          "changed": true
+        },
+        "focusChain": [
+          "mdui-button-icon/button fv=false",
+          "mdui-button-icon/button fv=false",
+          "mdui-tab fv=true",
+          "mdui-tab fv=true",
+          "mdui-tab fv=true",
+          "mdui-button#btn-primary/button fv=false",
+          "mdui-button#btn-tonal/button fv=false",
+          "mdui-button#btn-outlined/button fv=false",
+          "mdui-button#btn-text/button fv=false",
+          "mdui-button-icon#btn-icon/button fv=false",
+          "mdui-text-field#field-filled/input fv=false",
+          "mdui-text-field#field-outlined/input fv=false",
+          "mdui-checkbox#chk/input fv=false",
+          "mdui-checkbox#chk-checked/input fv=false",
+          "mdui-radio#radio-1 fv=true",
+          "mdui-switch#switch-1/input fv=false"
+        ],
+        "focusReachesButton": true
+      },
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "failedRequests": [
+        "https://fonts.googleapis.com/icon?family=Material+Icons :: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    },
+    "430": {
+      "checks": {
+        "definedTags": [
+          "mdui-top-app-bar",
+          "mdui-button",
+          "mdui-button-icon",
+          "mdui-text-field",
+          "mdui-checkbox",
+          "mdui-radio-group",
+          "mdui-radio",
+          "mdui-switch",
+          "mdui-chip",
+          "mdui-tabs",
+          "mdui-tab",
+          "mdui-tab-panel",
+          "mdui-list",
+          "mdui-list-item",
+          "mdui-dialog",
+          "mdui-fab",
+          "mdui-navigation-bar",
+          "mdui-navigation-bar-item",
+          "mdui-slider",
+          "mdui-linear-progress"
+        ],
+        "missingTags": [],
+        "elementCount": 44,
+        "headingVisible": true,
+        "hOverflow": 0,
+        "btnPrimary": true,
+        "btnDisabledNoFire": true,
+        "btnDisabledAttr": true,
+        "fieldValue": "hello",
+        "checkboxToggle": true,
+        "checkboxPreset": true,
+        "radioSwitch": true,
+        "switchToggle": true,
+        "tabStatus": true,
+        "tabPanel": true,
+        "navStatus": true,
+        "navValue": "list",
+        "dialogOpen": true,
+        "dialogClosed": true,
+        "sliderDrag": {
+          "before": 40,
+          "after": 83,
+          "changed": true
+        },
+        "focusChain": [
+          "mdui-button-icon/button fv=false",
+          "mdui-button-icon/button fv=false",
+          "mdui-tab fv=true",
+          "mdui-tab fv=true",
+          "mdui-tab fv=true",
+          "mdui-button#btn-primary/button fv=false",
+          "mdui-button#btn-tonal/button fv=false",
+          "mdui-button#btn-outlined/button fv=false",
+          "mdui-button#btn-text/button fv=false",
+          "mdui-button-icon#btn-icon/button fv=false",
+          "mdui-text-field#field-filled/input fv=false",
+          "mdui-text-field#field-outlined/input fv=false",
+          "mdui-checkbox#chk/input fv=false",
+          "mdui-checkbox#chk-checked/input fv=false",
+          "mdui-radio#radio-1 fv=true",
+          "mdui-switch#switch-1/input fv=false"
+        ],
+        "focusReachesButton": true
+      },
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "failedRequests": [
+        "https://fonts.googleapis.com/icon?family=Material+Icons :: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    }
+  },
+  "focusShotActive": "mdui-tab",
+  "reducedMotion": {
+    "renders": true,
+    "pageErrors": []
+  },
+  "finishedAt": "2026-12-02T07:33:31.945Z"
+}
