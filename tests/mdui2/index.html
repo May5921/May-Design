@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MDUI 2.1.5 官方组件验收页</title>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="./node_modules/mdui/mdui.css">
+<script src="./node_modules/mdui/mdui.global.js"></script>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; }
+  main { padding: 8px 16px 120px; }
+  h2 { font-size: 16px; margin: 20px 0 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+  #status { background: rgb(var(--mdui-color-secondary-container)); border-radius: 8px; padding: 8px 12px; font-size: 14px; min-height: 20px; }
+  .field-col { display: flex; flex-direction: column; gap: 12px; max-width: 420px; }
+  mdui-fab { position: fixed; right: 16px; bottom: 88px; }
+</style>
+</head>
+<body>
+<mdui-top-app-bar id="appbar">
+  <mdui-button-icon icon="menu" aria-label="菜单"></mdui-button-icon>
+  <mdui-top-app-bar-title>MDUI 2 验收</mdui-top-app-bar-title>
+  <mdui-button-icon icon="more_vert" aria-label="更多"></mdui-button-icon>
+</mdui-top-app-bar>
+<main>
+  <p>mdui 2.1.5 · MIT · 官方组件演示</p>
+
+  <section aria-label="状态">
+    <p id="status">last action: none</p>
+  </section>
+
+  <section aria-label="标签页">
+    <h2>标签页导航</h2>
+    <mdui-tabs id="tabs" value="tab-1">
+      <mdui-tab value="tab-1">组件</mdui-tab>
+      <mdui-tab value="tab-2">列表</mdui-tab>
+      <mdui-tab value="tab-3">关于</mdui-tab>
+      <mdui-tab-panel slot="panel" value="tab-1">组件面板</mdui-tab-panel>
+      <mdui-tab-panel slot="panel" value="tab-2">列表面板</mdui-tab-panel>
+      <mdui-tab-panel slot="panel" value="tab-3">关于面板</mdui-tab-panel>
+    </mdui-tabs>
+  </section>
+
+  <section aria-label="按钮">
+    <h2>按钮</h2>
+    <div class="row">
+      <mdui-button id="btn-primary">Filled</mdui-button>
+      <mdui-button id="btn-tonal" variant="tonal">Tonal</mdui-button>
+      <mdui-button id="btn-outlined" variant="outlined">Outlined</mdui-button>
+      <mdui-button id="btn-text" variant="text">Text</mdui-button>
+      <mdui-button id="btn-disabled" disabled>Disabled</mdui-button>
+      <mdui-button-icon id="btn-icon" icon="favorite" aria-label="收藏"></mdui-button-icon>
+    </div>
+  </section>
+
+  <section aria-label="输入">
+    <h2>文本输入</h2>
+    <div class="field-col">
+      <mdui-text-field id="field-filled" label="Filled 字段" helper="支持文本"></mdui-text-field>
+      <mdui-text-field id="field-outlined" variant="outlined" label="Outlined 字段"></mdui-text-field>
+      <mdui-text-field id="field-disabled" label="禁用字段" disabled></mdui-text-field>
+    </div>
+  </section>
+
+  <section aria-label="选择">
+    <h2>选择控件</h2>
+    <div class="row">
+      <mdui-checkbox id="chk">选项 A</mdui-checkbox>
+      <mdui-checkbox id="chk-checked" checked>选项 B（已选）</mdui-checkbox>
+      <mdui-checkbox id="chk-disabled" disabled>禁用</mdui-checkbox>
+    </div>
+    <div class="row">
+      <mdui-radio-group id="radios" value="2">
+        <mdui-radio id="radio-1" value="1">单选 1</mdui-radio>
+        <mdui-radio id="radio-2" value="2">单选 2</mdui-radio>
+      </mdui-radio-group>
+    </div>
+    <div class="row">
+      <mdui-switch id="switch-1"></mdui-switch><span>开关</span>
+      <mdui-switch id="switch-on" checked></mdui-switch><span>开关（开）</span>
+    </div>
+    <div class="row">
+      <mdui-chip id="chip-1" selectable>筛选 1</mdui-chip>
+      <mdui-chip id="chip-2" selectable selected>筛选 2</mdui-chip>
+      <mdui-chip id="chip-3">普通</mdui-chip>
+    </div>
+    <div class="row">
+      <mdui-slider id="slider" min="0" max="100" value="40"></mdui-slider>
+    </div>
+  </section>
+
+  <section aria-label="列表">
+    <h2>列表与进度</h2>
+    <mdui-list id="list">
+      <mdui-list-item id="item-1">列表项一</mdui-list-item>
+      <mdui-list-item id="item-2">列表项二</mdui-list-item>
+      <mdui-list-item id="item-3">列表项三</mdui-list-item>
+    </mdui-list>
+    <mdui-linear-progress id="progress" value="50" max="100"></mdui-linear-progress>
+  </section>
+
+  <section aria-label="对话框">
+    <h2>对话框</h2>
+    <mdui-button id="btn-dialog" variant="outlined">打开对话框</mdui-button>
+    <mdui-dialog id="dialog" headline="确认操作">
+      这是官方 mdui-dialog 组件。
+      <mdui-button id="btn-dialog-close" slot="action" variant="text">关闭</mdui-button>
+    </mdui-dialog>
+  </section>
+</main>
+<mdui-fab id="fab" icon="add" aria-label="新建"></mdui-fab>
+<mdui-navigation-bar id="navbar" value="home">
+  <mdui-navigation-bar-item id="nav-home" value="home" icon="home">首页</mdui-navigation-bar-item>
+  <mdui-navigation-bar-item id="nav-list" value="list" icon="list">列表</mdui-navigation-bar-item>
+  <mdui-navigation-bar-item id="nav-me" value="me" icon="person">我的</mdui-navigation-bar-item>
+</mdui-navigation-bar>
+<script>
+  const status = document.getElementById('status');
+  const setStatus = (t) => { status.textContent = 'last action: ' + t; };
+  for (const [id, name] of [['btn-primary','filled'],['btn-tonal','tonal'],['btn-outlined','outlined'],['btn-text','text'],['btn-icon','icon'],['fab','fab']]) {
+    document.getElementById(id).addEventListener('click', () => setStatus(name));
+  }
+  document.getElementById('tabs').addEventListener('change', (e) => setStatus('tab-' + e.target.value));
+  document.getElementById('navbar').addEventListener('change', (e) => setStatus('nav-' + e.target.value));
+  const dialog = document.getElementById('dialog');
+  document.getElementById('btn-dialog').addEventListener('click', () => { dialog.open = true; setStatus('dialog-open'); });
+  document.getElementById('btn-dialog-close').addEventListener('click', () => { dialog.open = false; setStatus('dialog-close'); });
+</script>
+</body>
+</html>
