@@ -1,7 +1,7 @@
 # Google Design
 
-个人 Google 设计复用中心，M3 为主，M3E 为辅。非 Google 官方项目。
+Google 设计复用中心（非官方）。M3 优先，M3E 可选；不自研组件框架。
 
-唯一入口：先读 AGENTS.md，再按技术栈选择 m3/libraries.md；仅需要表现力增强时读 expressive/README.md。真实产品参考见 references/README.md，验收见 tests/README.md。
+唯一入口：先读 AGENTS.md；官方源码见 [m3/official.md](m3/official.md)，平台选型见 [m3/libraries.md](m3/libraries.md)，完整应用参考见 [references/README.md](references/README.md)。按需读取 [expressive](expressive/README.md) 与 [测试](tests/README.md)。
 
-不自研组件框架、不复制整仓、不强制混用其他设计语言。当前选型均为候选，未运行验收。
+官方源码已核验八项固定提交和根许可证；运行验收仍待完成。
