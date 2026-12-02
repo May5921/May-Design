@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Material Web 2.5.0 官方组件验收页</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<style>
+  :root { color-scheme: light; }
+  body { font-family: Roboto, system-ui, sans-serif; margin: 0; background: #fefbff; color: #1d1b20; }
+  header { padding: 16px 16px 8px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 20px 0 8px; }
+  main { padding: 0 16px 96px; }
+  section { margin-bottom: 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  #status { background: #e8def8; border-radius: 8px; padding: 8px 12px; font-size: 14px; min-height: 20px; }
+  .panel { padding: 12px 4px; font-size: 14px; }
+  md-fab { position: fixed; right: 16px; bottom: 24px; }
+  md-dialog { max-width: 320px; }
+  .field-col { display: flex; flex-direction: column; gap: 12px; max-width: 420px; }
+</style>
+<script type="module" src="./bundle.js"></script>
+</head>
+<body>
+<header>
+  <h1>Material Web 验收</h1>
+  <div>@material/web 2.5.0 · Apache-2.0 · 官方组件演示</div>
+</header>
+<main>
+  <section aria-label="导航">
+    <md-tabs id="tabs">
+      <md-primary-tab id="tab-0" aria-controls="panel-0">组件</md-primary-tab>
+      <md-primary-tab id="tab-1" aria-controls="panel-1">列表</md-primary-tab>
+      <md-primary-tab id="tab-2" aria-controls="panel-2">关于</md-primary-tab>
+    </md-tabs>
+    <div class="panel" id="panel-0" role="tabpanel">组件面板：按钮、输入与选择控件。</div>
+    <div class="panel" id="panel-1" role="tabpanel" hidden>列表面板：见下方列表区。</div>
+    <div class="panel" id="panel-2" role="tabpanel" hidden>关于面板：官方示例运行验收页。</div>
+  </section>
+
+  <section aria-label="状态">
+    <p id="status">last action: none</p>
+  </section>
+
+  <section aria-label="按钮">
+    <h2>按钮</h2>
+    <div class="row">
+      <md-filled-button id="btn-primary">Filled</md-filled-button>
+      <md-outlined-button id="btn-outlined">Outlined</md-outlined-button>
+      <md-text-button id="btn-text">Text</md-text-button>
+      <md-filled-button id="btn-disabled" disabled>Disabled</md-filled-button>
+      <md-icon-button id="btn-icon" aria-label="收藏"><md-icon>favorite</md-icon></md-icon-button>
+    </div>
+  </section>
+
+  <section aria-label="输入">
+    <h2>文本输入</h2>
+    <div class="field-col">
+      <md-filled-text-field id="field-filled" label="Filled 字段" supporting-text="支持文本"></md-filled-text-field>
+      <md-outlined-text-field id="field-outlined" label="Outlined 字段"></md-outlined-text-field>
+      <md-filled-text-field id="field-disabled" label="禁用字段" disabled></md-filled-text-field>
+    </div>
+  </section>
+
+  <section aria-label="选择">
+    <h2>选择控件</h2>
+    <div class="row">
+      <label><md-checkbox id="chk"></md-checkbox> 选项 A</label>
+      <label><md-checkbox id="chk-checked" checked></md-checkbox> 选项 B（已选）</label>
+      <label><md-checkbox id="chk-disabled" disabled></md-checkbox> 禁用</label>
+    </div>
+    <div class="row" role="radiogroup" aria-label="单选">
+      <label><md-radio id="radio-1" name="g1" value="1"></md-radio> 单选 1</label>
+      <label><md-radio id="radio-2" name="g1" value="2" checked></md-radio> 单选 2</label>
+    </div>
+    <div class="row">
+      <label><md-switch id="switch-1"></md-switch> 开关</label>
+      <label><md-switch id="switch-on" selected></md-switch> 开关（开）</label>
+    </div>
+    <div class="row">
+      <md-chip-set id="chips">
+        <md-filter-chip label="筛选 1" id="chip-1"></md-filter-chip>
+        <md-filter-chip label="筛选 2" id="chip-2" selected></md-filter-chip>
+        <md-assist-chip label="辅助"></md-assist-chip>
+      </md-chip-set>
+    </div>
+    <div class="row">
+      <md-slider id="slider" min="0" max="100" value="40" labeled></md-slider>
+    </div>
+  </section>
+
+  <section aria-label="列表">
+    <h2>列表与进度</h2>
+    <md-list id="list">
+      <md-list-item id="item-1">列表项一</md-list-item>
+      <md-list-item id="item-2">列表项二</md-list-item>
+      <md-list-item id="item-3">列表项三</md-list-item>
+    </md-list>
+    <md-linear-progress id="progress" value="0.5"></md-linear-progress>
+  </section>
+
+  <section aria-label="对话框">
+    <h2>对话框</h2>
+    <md-outlined-button id="btn-dialog">打开对话框</md-outlined-button>
+    <md-dialog id="dialog">
+      <div slot="headline">确认操作</div>
+      <form slot="content" method="dialog">这是官方 md-dialog 组件。</form>
+      <div slot="actions">
+        <md-text-button id="btn-dialog-close">关闭</md-text-button>
+      </div>
+    </md-dialog>
+  </section>
+</main>
+<md-fab id="fab" aria-label="新建"><md-icon slot="icon">add</md-icon></md-fab>
+<script type="module">
+  const status = document.getElementById('status');
+  const setStatus = (t) => { status.textContent = 'last action: ' + t; };
+  for (const [id, name] of [['btn-primary','filled'],['btn-outlined','outlined'],['btn-text','text'],['btn-icon','icon'],['fab','fab']]) {
+    document.getElementById(id).addEventListener('click', () => setStatus(name));
+  }
+  const tabs = document.getElementById('tabs');
+  tabs.addEventListener('change', () => {
+    for (let i = 0; i < 3; i++) {
+      document.getElementById('panel-' + i).hidden = tabs.activeTabIndex !== i;
+    }
+    setStatus('tab-' + tabs.activeTabIndex);
+  });
+  document.getElementById('btn-dialog').addEventListener('click', () => {
+    document.getElementById('dialog').show();
+    setStatus('dialog-open');
+  });
+  document.getElementById('btn-dialog-close').addEventListener('click', () => {
+    document.getElementById('dialog').close();
+    setStatus('dialog-close');
+  });
+</script>
+</body>
+</html>
