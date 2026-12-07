@@ -18,7 +18,9 @@ PRINCIPLES.md 的应用索引，不另设审美规则。M3 默认，M3E 按需�
 | 连续记录 | List + Divider | 共享表面，不重复套容器 |
 | 独立对象 | Card | 引用、媒体、会员等，避免无意义嵌套 |
 | 横向关联内容 | Carousel | 横向浏览有价值才采用 |
-| 临时操作 | Menu / Bottom Sheet | 重要决策用 Dialog |
+| 临时操作 | Menu / Bottom Sheet | 短任务就地完成，复杂任务独立页；可关闭、保留上下文；重要决策用 Dialog |
+| 低频目的地 | Navigation Drawer / 全部服务 | 明确入口，可搜索；不隐藏高频能力 |
+| 上下文行动 | 行内操作 / Contextual Action Bar | 随对象或选中状态出现，退出可恢复 |
 | 新内容 | 轻量更新条或临时实色胶囊 | 保持阅读位置，用户主动查看 |
 | 未读与状态 | 字重、文字、圆点或 Badge | 有意义的数量才显示；不滥用彩色徽章 |
 | 反馈 | Snackbar / Progress / Loading Indicator | 普通成功不弹窗，不伪造进度 |
