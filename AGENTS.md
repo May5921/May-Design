@@ -1,10 +1,21 @@
-# 开发规则
+# May Design · Agent 执行入口
 
-1. 先理解业务、角色、页面与交互，保留原有功能。
-2. 默认 M3，品牌色按业务配置；M3E 仅在明确改善体验时使用。
-3. 按 m3/libraries.md 选一个平台实现，优先官方或成熟开源依赖，固定版本，不自研框架、不整仓复制。
-4. 真实产品参考须记录来源与日期，不复制专有素材。
-5. 实际渲染、交互、异常状态、窄屏、无障碍测试通过后才标记 verified；用户认可后才标 owner-approved。未测试一律 candidate。
-6. 不把 Web Components 直接当作微信小程序原生组件；平台不兼容须明确说明。
-7. 不新增重复资料；优先更新现有入口。不得为设计风格删减业务功能。
-8. 产品构图与视觉决策必须先读 [开放式设计原则 v1.0](references/product-composition.md#9-开放式设计原则open-design-principles-v10)；默认开放布局、按语义选择组件、视觉重量匹配业务，不机械禁止卡片、胶囊或色彩。具体实现仍按第 5 条验收，项目既有业务裁决优先。
+1. 真实业务、用户裁决及项目既有约束优先；不因视觉改变功能、流程、权限、金额、导航契约。
+2. 必读 [PRINCIPLES.md](PRINCIPLES.md)，通用设计判断唯一权威。尊重产品品牌与原有组件。
+3. M3 默认，M3E 按需；遵循平台规范和无障碍。参考不构成强制规则。
+
+## 按需读取（禁止默认通读全库）
+| 任务 | 文档 |
+|---|---|
+| 组件选择 | [COMPONENTS.md](COMPONENTS.md) |
+| 页面构图 | [PATTERNS.md](PATTERNS.md) |
+| 视觉令牌 | [FOUNDATIONS.md](FOUNDATIONS.md) |
+| 实施、审查、交付 | [REVIEW.md](REVIEW.md) |
+| MIO / Shop / 兔宝宝 | [项目约束](references/project-constraints.md) 对应章节 |
+| 依赖与平台 | [平台选型](m3/libraries.md)，按需查 [官方索引](references/README.md) |
+| 实测证据 | [tests/README.md](tests/README.md) 对应平台 |
+
+- 优先复用既有令牌与组件；固定依赖版本、核对许可。不自研框架、不整仓复制、不把 Web Components 当微信原生组件。
+- 参考真实产品须注明来源日期，不复制专有素材；原型不得冒充生产结果。
+- archive/ 与旧提交仅供追溯，禁止当作现行指令。新增规则更新唯一权威文档，不累加重复提示词。
+- 验收状态按 REVIEW.md：candidate / verified / owner-approved。

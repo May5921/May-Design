@@ -1,9 +1,17 @@
 # May Design
 
-自主产品设计资产库，以开放式设计原则为设计判断基础，以 Google Material 3 为组件与交互实现基础；M3E 按需使用。不自研组件框架，不属于 Google 官方项目。
+自主产品设计资产库。内容决定结构，语义决定形态，价值决定重量。
 
-唯一执行入口：先读 [AGENTS.md](AGENTS.md)。核心设计资产：[开放式设计原则 v1.0](references/product-composition.md#9-开放式设计原则open-design-principles-v10)。其余资料按任务需要查阅，不默认通读全库。
+**唯一执行入口：[AGENTS.md](AGENTS.md)**。默认只读入口和 [PRINCIPLES.md](PRINCIPLES.md)，其余按任务加载。
 
-实现参考：[官方源码](m3/official.md) · [平台选型](m3/libraries.md) · [应用参考](references/README.md) · [Expressive](expressive/README.md) · [测试](tests/README.md)。
+| 核心资产 | 职责 |
+|---|---|
+| [PRINCIPLES.md](PRINCIPLES.md) | 设计判断 |
+| [COMPONENTS.md](COMPONENTS.md) | 组件语义 |
+| [PATTERNS.md](PATTERNS.md) | 页面构图 |
+| [FOUNDATIONS.md](FOUNDATIONS.md) | 视觉基础 |
+| [REVIEW.md](REVIEW.md) | 验收 |
 
-官方源码已核验八项固定提交和根许可证；运行验收仍待完成。产品设计实践与具体实现仍需独立验收。
+实现：M3 默认、M3 Expressive 按需，非 Google 官方项目。[平台选型](m3/libraries.md) · [官方参考](references/README.md) · [实测证据](tests/README.md)。
+
+[项目约束](references/project-constraints.md) 按项目读取。[历史归档](archive/) 不进入默认上下文。
