@@ -27,3 +27,7 @@
 | 表单 | [官方 Text fields](https://m3.material.io/components/text-fields/overview) | 标签、辅助文本、错误、焦点；无已验证完整表单案例 |
 
 Jetchat 官方 README 明确描述 UserInput 的 BackHandler、FocusRequester、onFocusChanged、状态保存，以及 ConversationContent 的 navigationBarsPadding/imePadding。Reply README 描述窗口尺寸与导航、列表详情的联动。跨平台仅复用行为，不直接搬 Kotlin。验收均待运行。
+
+## 跨体系交互研究
+
+按用户问题查 [外部交互模式索引](interaction-research.md)，重点复用成熟模式与平台能力，不重新建立第三方组件库或复制专有案例。
