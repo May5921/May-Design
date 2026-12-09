@@ -17,4 +17,6 @@
 
 | 高频专业工具、空间复用、对象操作、隐形交互细节 | [Linear 交互机制研究](linear-interaction-patterns.md) | 29 种有官方出处的机制、适用边界及候选验收；按问题选取，不强制应用到大众移动端或 Shop |
 
+| 交互载体取舍、反过度设计、可访问披露 | [交互决策研究](interaction-decision-evidence.md) | NN/G、GOV.UK、Apple、Android、W3C、Linear 对照证据；包含反例和验证方法 |
+
 记录模板：问题 / URL / 查阅日期 / 适用前提 / 候选模式 / 本项目适配差异 / 许可与版本 / 测试证据。只有获得证据才升级为本库验证案例。
