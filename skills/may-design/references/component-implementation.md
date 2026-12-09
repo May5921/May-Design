@@ -39,4 +39,4 @@ node /path/to/may-design/scripts/audit-material-web.mjs http://localhost:5173/ m
 ```
 需要当前项目可解析 playwright 或 @playwright/test 且 Chromium 已安装。使用无生产写入的本地测试页面，传入当前应出现的组件；不要求每页出现五种按钮。脚本不安装依赖、不主动点击或提交。检查注册、实例升级、可见尺寸、横向溢出、JS 异常；不能证明 npm 来源，仍需检查锁文件和 import，也不能代替任务、焦点、恢复及无障碍测试。
 
-此新脚本为 candidate；既有证据与当前项目测试分开。官方覆盖不足时允许适配并注明。
+注册检查使用独立浏览器可见性函数，检查零透明度、visibility、content-visibility 与尺寸；只要求传入标签至少一个可见实例，不等于检测所有控件、遮挡、可操作性或官方来源。浏览器 fixture 已做 27 项对照，完整 Node CLI 与实际官方组件集成仍待运行。既有证据与当前项目测试分开。官方覆盖不足时允许适配并注明。

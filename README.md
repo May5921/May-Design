@@ -24,3 +24,7 @@
 [skills/may-design/](skills/may-design/) 为可独立复制的技能目录，遵循 [Agent Skills 开放规范](https://agentskills.io/specification)。宿主自动发现与安装方式因客户端而异，参阅 [Codex 官方说明](https://learn.chatgpt.com/docs/build-skills) 和 [Gemini CLI 官方说明](https://geminicli.com/docs/cli/creating-skills/)。不支持 Skills 时直接使用 AGENTS.md。
 
 根文件仍为规范唯一维护源。修改后运行 `python scripts/sync-skill.py`，提交前运行 `python scripts/sync-skill.py --check`。技能独立安装须复制整个 may-design 目录。历史截图、完整日志仍在原仓库，不属于技能运行必需资产。新注册检查脚本及宿主激活效果待实测；不宣称跨模型性能提升。
+
+## Skill 评估与迭代
+
+[评估流程及任务集](tests/evals/README.md) · [第一轮实际记录](tests/evals/round-001.md)。区分模型行为测试与工具 fixture，不以工具通过率代替模型效果。
