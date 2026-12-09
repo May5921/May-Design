@@ -16,6 +16,7 @@
 |---|---|
 | 所有任务 | PRINCIPLES.md；查当前项目约束 |
 | 新建页面、重构导航、增加功能、交互不合理 | [INTERACTION.md](INTERACTION.md) → [PATTERNS.md](PATTERNS.md) |
+| 新页面、重大视觉/交互重构、训练 | [真实产品参考](references/product-atlas/README.md)，按任务查少量相关案例并实际核对图像/流程；小修复不强制 |
 | 组件选择 | [COMPONENTS.md](COMPONENTS.md) |
 | 视觉令牌、选中状态 | [FOUNDATIONS.md](FOUNDATIONS.md) |
 | 实施、审查、交付 | [REVIEW.md](REVIEW.md) |

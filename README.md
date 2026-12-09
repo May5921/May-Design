@@ -28,3 +28,7 @@
 ## Skill 评估与迭代
 
 [评估流程及任务集](tests/evals/README.md) · [第一轮实际记录](tests/evals/round-001.md)。区分模型行为测试与工具 fixture，不以工具通过率代替模型效果。
+
+## 真实产品参考库
+
+[产品参考与任务索引](references/product-atlas/README.md) · [Google 案例](references/product-atlas/google.md) · [商业产品案例](references/product-atlas/products.md) · [参考驱动训练](references/product-atlas/training.md)。Google 为根、优秀产品为教材；证据分级，候选迁移需验证。

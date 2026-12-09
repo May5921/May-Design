@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "checked": "2026-12-10",
+  "note": "Tag index of source-backed candidates, not a corpus of licensed screenshots or tested product UX. Evidence types are explained in README.",
+  "cases": [
+    {
+      "id": "G01",
+      "product": "Google Design",
+      "task": "M3E 表达与重量",
+      "ref": "google.md#g01",
+      "evidence": "visual-research",
+      "tags": [
+        "visual",
+        "hierarchy",
+        "motion",
+        "brand"
+      ]
+    },
+    {
+      "id": "G02",
+      "product": "Gmail",
+      "task": "高密度收件箱与详情",
+      "ref": "google.md#g02",
+      "evidence": "visual-secondary",
+      "tags": [
+        "list",
+        "detail",
+        "search",
+        "density",
+        "compose"
+      ]
+    },
+    {
+      "id": "G03",
+      "product": "Gmail",
+      "task": "跨模块工作台与快速回复",
+      "ref": "google.md#g03",
+      "evidence": "documented",
+      "tags": [
+        "workspace",
+        "navigation",
+        "reply",
+        "composition"
+      ]
+    },
+    {
+      "id": "G04",
+      "product": "Google Drive",
+      "task": "搜索条件与结果集合",
+      "ref": "google.md#g04",
+      "evidence": "documented",
+      "tags": [
+        "search",
+        "filter",
+        "list",
+        "files"
+      ]
+    },
+    {
+      "id": "G05",
+      "product": "Google Photos",
+      "task": "媒体组织与搜索",
+      "ref": "google.md#g05",
+      "evidence": "documented",
+      "tags": [
+        "media",
+        "gallery",
+        "search",
+        "navigation"
+      ]
+    },
+    {
+      "id": "G06",
+      "product": "Google Photos",
+      "task": "多选及分享范围",
+      "ref": "google.md#g06",
+      "evidence": "documented",
+      "tags": [
+        "selection",
+        "bulk",
+        "media",
+        "risk"
+      ]
+    },
+    {
+      "id": "G07",
+      "product": "Google Maps",
+      "task": "地图、发现、上滑内容",
+      "ref": "google.md#g07",
+      "evidence": "documented",
+      "tags": [
+        "map",
+        "discovery",
+        "sheet",
+        "context"
+      ]
+    },
+    {
+      "id": "G08",
+      "product": "Google app Images",
+      "task": "发现 → 收藏 → 再发现",
+      "ref": "google.md#g08",
+      "evidence": "visual-sequence",
+      "tags": [
+        "feed",
+        "gallery",
+        "collection",
+        "sheet",
+        "discovery",
+        "save"
+      ]
+    },
+    {
+      "id": "P01",
+      "product": "X",
+      "task": "关注流、列表与收藏",
+      "ref": "products.md#p01",
+      "evidence": "documented",
+      "tags": [
+        "feed",
+        "collection",
+        "filter",
+        "save"
+      ]
+    },
+    {
+      "id": "P02",
+      "product": "Linear",
+      "task": "选择、批量操作、视图属性",
+      "ref": "products.md#p02",
+      "evidence": "documented",
+      "tags": [
+        "list",
+        "bulk",
+        "selection",
+        "workspace",
+        "filter"
+      ]
+    },
+    {
+      "id": "P03",
+      "product": "Airbnb",
+      "task": "条件筛选与比较",
+      "ref": "products.md#p03",
+      "evidence": "documented",
+      "tags": [
+        "search",
+        "filter",
+        "comparison",
+        "commerce"
+      ]
+    },
+    {
+      "id": "P04",
+      "product": "Uber",
+      "task": "首页、服务目录与行程状态",
+      "ref": "products.md#p04",
+      "evidence": "visual-promo",
+      "tags": [
+        "services",
+        "home",
+        "navigation",
+        "status",
+        "map"
+      ]
+    },
+    {
+      "id": "P05",
+      "product": "Spotify",
+      "task": "内容模式与原位消费",
+      "ref": "products.md#p05",
+      "evidence": "visual-promo",
+      "tags": [
+        "feed",
+        "media",
+        "mode",
+        "brand",
+        "playback"
+      ]
+    },
+    {
+      "id": "P06",
+      "product": "支付宝",
+      "task": "服务发现和对话式办理",
+      "ref": "products.md#p06",
+      "evidence": "documented",
+      "tags": [
+        "services",
+        "home",
+        "conversation",
+        "risk"
+      ]
+    },
+    {
+      "id": "P07",
+      "product": "微信",
+      "task": "服务入口与小程序",
+      "ref": "products.md#p07",
+      "evidence": "documented",
+      "tags": [
+        "services",
+        "search",
+        "navigation",
+        "context"
+      ]
+    },
+    {
+      "id": "P08",
+      "product": "ChatGPT",
+      "task": "回答内的信息与来源披露",
+      "ref": "products.md#p08",
+      "evidence": "documented",
+      "tags": [
+        "conversation",
+        "sources",
+        "disclosure",
+        "research"
+      ]
+    },
+    {
+      "id": "P09",
+      "product": "Notion",
+      "task": "同数据多视图与视图设置",
+      "ref": "products.md#p09",
+      "evidence": "documented",
+      "tags": [
+        "workspace",
+        "filter",
+        "view",
+        "group",
+        "list"
+      ]
+    }
+  ]
+}

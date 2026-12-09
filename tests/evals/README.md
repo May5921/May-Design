@@ -31,3 +31,7 @@
 ## 实际迭代记录
 
 - [Round 001：组件检查器对抗测试](round-001.md)：已运行浏览器函数 fixture；独立模型基准未运行。
+
+## 参考驱动训练扩展
+
+[真实产品参考](../../references/product-atlas/README.md) · [参考包与双向审查](../../references/product-atlas/training.md)。评估参考库增益时单独控制有/无参考变量；现有模型实验仍未运行。

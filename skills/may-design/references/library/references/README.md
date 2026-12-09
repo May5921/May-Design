@@ -14,7 +14,7 @@
 | Now in Android | 信息流、收藏、导航、真实应用架构 |
 | Flutter Samples / material_3_demo | M3 组件、颜色、排版、浅深色、自适应布局 |
 
-这些是官方参考，不等同 Gmail、Drive、Maps 的专有源码。真实产品研究仅按需求记录来源、日期和交互证据；当前未采集截图或运行上述应用。
+这些是官方参考，不等同 Gmail、Drive、Maps 的专有源码。真实产品的来源、日期、视觉状态与行为证据另见 [产品参考库](product-atlas/README.md)。上述开源应用本轮未运行。
 
 ## 交互与页面调用索引
 
@@ -31,3 +31,7 @@ Jetchat 官方 README 明确描述 UserInput 的 BackHandler、FocusRequester、
 ## 跨体系交互研究
 
 按用户问题查 [外部交互模式索引](interaction-research.md)，重点复用成熟模式与平台能力，不重新建立第三方组件库或复制专有案例。
+
+## 真实产品与组合设计
+
+[产品参考库](product-atlas/README.md) 是 Google 与优秀商业产品的任务检索入口；视觉证据和文档证据分级，不将历史图片称为最新版。
