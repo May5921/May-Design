@@ -15,4 +15,6 @@
 | AI 与组件对接 | [Storybook MCP](https://storybook.js.org/docs/10/ai/mcp/overview)、[Figma MCP](https://github.com/figma/mcp-server-guide) | 可选工具；先核对运行环境能力，不作为模型使用本库的必需条件 |
 | 可重复验收 | [Playwright snapshots](https://playwright.dev/docs/test-snapshots)、[Storybook interaction tests](https://storybook.js.org/docs/writing-tests/interaction-testing)、[WCAG 2.2](https://www.w3.org/TR/WCAG22/) | 适用 Web/组件测试；平台原生仍需对应工具 |
 
+| 高频专业工具、空间复用、对象操作、隐形交互细节 | [Linear 交互机制研究](linear-interaction-patterns.md) | 29 种有官方出处的机制、适用边界及候选验收；按问题选取，不强制应用到大众移动端或 Shop |
+
 记录模板：问题 / URL / 查阅日期 / 适用前提 / 候选模式 / 本项目适配差异 / 许可与版本 / 测试证据。只有获得证据才升级为本库验证案例。
