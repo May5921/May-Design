@@ -1,0 +1,1 @@
+The MIT license covers original May Design material only. Third-party dependencies, references, screenshots, trademarks and any other third-party material remain subject to their respective terms. May Design is independent of Google and referenced products. Preserve upstream attribution. Review historical material before redistribution.
