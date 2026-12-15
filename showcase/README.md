@@ -11,3 +11,7 @@ Open [index.html](index.html) locally after cloning, or serve the directory usin
 | Reading | Find unread articles and read one | continuous rows, metadata hierarchy, full-width content |
 
 Do not report these prototypes as cross-model evidence. For a real upstream redesign, pin a commit, obtain a lawful baseline screenshot, preserve functional contracts, run both variants on identical data and publish actual tests. The three upstream integrations and real before/after screenshots remain pending.
+
+## Verification
+
+[Actual browser smoke test results](TEST-RESULTS.md) · [Reproduction script](check.py). 24/24 fixture flows passed; this does not establish design superiority or upstream compatibility.
