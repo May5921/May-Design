@@ -5,7 +5,7 @@ PRINCIPLES.md 的应用索引，不另设审美规则。M3 默认，M3E 按需�
 | 语义 | 优先形式 | 边界 |
 |---|---|---|
 | 内容导航 | Primary Tabs / Secondary Tabs | 短/全宽下划线按层级区分 |
-| 主要目的地 | Navigation Bar / Rail / Drawer | 适应设备与原有导航契约，底栏选中胶囊可保留 |
+| 主要目的地 | Navigation Bar / Rail / Drawer | 适应设备与原有导航契约，M3 底栏保留选中指示器，不用下划线替代 |
 | 列表/地图等模式切换 | Segmented Buttons / Connected Button Group | 不代替普通内容导航 |
 | 搜索 | Search Bar | 保留输入、清除、结果、返回 |
 | 筛选、多选 | Filter Chip / Checkbox | 明确选中反馈、可取消 |
@@ -27,3 +27,7 @@ PRINCIPLES.md 的应用索引，不另设审美规则。M3 默认，M3E 按需�
 | 空态与异常 | 准确短文案、恢复动作 | 不用营销横幅代替真实状态 |
 
 控件不得为视觉减法丧失辨识度或触控区域。验收见 REVIEW.md。
+
+## M3 底部导航
+
+采用平台现有 M3 Navigation Bar，默认 3–5 个同级目的地，图标、标签、选中胶囊与状态反馈遵循平台组件规格。中性基底与独立主题色按 FOUNDATIONS 映射；不为极简移除选中指示器。内容 Tabs 使用下划线，发布等动作使用独立按钮或 FAB，不伪装成目的地。切换保留各目的地必要状态；动效优先组件原生实现。用户明确锁定其他导航系统时遵循其约束。
